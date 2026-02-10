@@ -1,0 +1,11 @@
+{
+  "name": "vibeship",
+  "version": "0.1.0",
+  "description": "零成本上线 AI 产品平台",
+  "scripts": {
+    "dev": "npx serve src -p 3000",
+    "preview": "npx serve src -p 3000"
+  },
+  "author": "Arvin",
+  "license": "MIT"
+}
